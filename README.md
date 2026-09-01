@@ -3,9 +3,9 @@
 
 - 🔭 I’m currently working on **Image - Caption Generator**
 
-- 🌱 I’m currently learning **Artificial Intelligence , Digital Signal Processing**
+- 🌱 I’m currently learning **Artificial Intelligence, Digital Signal Processing**
 
-- 💬 Ask me about **ECE core subjects , python , C , AI**
+- 💬 Ask me about **ECE core subjects, python, C, AI**
 
 - 📫 How to reach me **mrudula31r@gmail.com**
 
